@@ -6,7 +6,7 @@ I study molecular machine learning and am learning to build LLM applications wit
 
 ### [KnowledgeHub](https://github.com/Hikl3815/knowledgehub) · Local document search
 
-A Python service retrieves paragraphs from bilingual notes. A Java client fetches the results, and a citation checker verifies exact quotes against their sources. This learning project uses AI-generated starter code and tests, with sample answers for now.
+A Python service retrieves paragraphs from bilingual notes. A Java client fetches the results, and a citation checker verifies exact quotes against their sources. The AI-generated starter includes an [optional local model adapter](https://github.com/Hikl3815/knowledgehub/blob/master/ask.py). Its tests use simulated responses. Live model evaluation is still open.
 
 **One useful miss**　Searching for `speed` misses a passage about `latency`. Returning more results cannot fix zero word overlap. My next experiment is to compare keyword and semantic retrieval and count the false matches each introduces.
 

@@ -4,10 +4,10 @@
 
 I study molecular machine learning and am learning to build LLM applications with Python and Java. Reading research papers sparked a question for me. When an assistant cites a paper, does the passage actually support its answer?
 
-### [KnowledgeHub](https://github.com/Hikl3815/git) · Local document search
+### [KnowledgeHub](https://github.com/Hikl3815/knowledgehub) · Local document search
 
 A Python service retrieves paragraphs from bilingual notes. A Java client fetches the results, and a citation checker verifies exact quotes against their sources. This learning project uses AI-generated starter code and tests, with sample answers for now.
 
 **One useful miss**　Searching for `speed` misses a passage about `latency`. Returning more results cannot fix zero word overlap. My next experiment is to compare keyword and semantic retrieval and count the false matches each introduces.
 
-[Search implementation](https://github.com/Hikl3815/git/blob/master/search_api.py) · [Evaluation cases](https://github.com/Hikl3815/git/blob/master/evaluate.py) · [Learning plan](https://github.com/Hikl3815/git/blob/master/README.zh-CN.md)
+[Search implementation](https://github.com/Hikl3815/knowledgehub/blob/master/search_api.py) · [Evaluation cases](https://github.com/Hikl3815/knowledgehub/blob/master/evaluate.py) · [Learning plan](https://github.com/Hikl3815/knowledgehub/blob/master/README.zh-CN.md)

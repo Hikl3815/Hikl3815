@@ -4,14 +4,19 @@
 
 我研究分子机器学习，也在学习用 Python 和 Java 开发大模型应用。读论文时，我经常想知道，助手引用的原文究竟能不能支持它给出的结论？
 
-### [KnowledgeHub](https://github.com/Hikl3815/knowledgehub) · 本地文档检索
+### 本地大模型应用项目
 
-这个学习项目把问题拆成三步。Python 服务从中英文笔记中检索段落，Java 客户端获取原文，引用检查器核对出处和逐字引文。初版代码和测试由 AI 生成。项目提供[可选的本地模型接口](https://github.com/Hikl3815/knowledgehub/blob/master/ask.py)，已用模拟响应测试，真实模型效果待验证。
+| 项目 | 可以查看的实现 |
+| --- | --- |
+| [KnowledgeHub](https://github.com/Hikl3815/knowledgehub) · Python | 用 BM25 检索中英文笔记，核对引文与出处。 |
+| [LLM Gateway](https://github.com/Hikl3815/llm-gateway) · Java 21 | 限制并发、处理超时并统计本地推理请求。 |
+| [LLM Eval](https://github.com/Hikl3815/llm-eval) · Python | 在同样的 10 道题上比较生成回答和原句选择。 |
+| [ResearchAgent](https://github.com/Hikl3815/research-agent) · Python | 对比文献笔记，在限定调用次数内选择并校验行号。 |
 
-**一个值得追踪的失败案例**　搜索 `speed` 时，系统找不到写着 `latency` 的段落。扩大候选数量也无济于事。下一步想比较关键词检索和语义检索，并检查语义相近时会不会引入更多误匹配。
+### 引文正确，回答就可靠吗？
 
-[检索源码](https://github.com/Hikl3815/knowledgehub/blob/master/search_api.py) · [评测样例](https://github.com/Hikl3815/knowledgehub/blob/master/evaluate.py) · [学习计划](https://github.com/Hikl3815/knowledgehub/blob/master/README.zh-CN.md)
+问缓存的价格时，本地 Qwen 小模型选出了一句“更新索引后应清理缓存”。引文确实存在，原文却没有给出价格。因此[评测](https://github.com/Hikl3815/llm-eval#results)分别记录检索命中和无答案时的拒答情况。
 
-### [ResearchAgent](https://github.com/Hikl3815/research-agent) · 文献笔记对比
+[逐题结果](https://github.com/Hikl3815/llm-eval/blob/main/reports/extract.json) · [本地复现](https://github.com/Hikl3815/llm-eval#reproduce) · [文献笔记对比表](https://github.com/Hikl3815/research-agent/blob/main/comparison.md)
 
-读完多篇论文，哪些方法已经记下，哪些信息还要回原文查找？这个 Python 原型把 Markdown 笔记整理成[可追溯的对比表](https://github.com/Hikl3815/research-agent/blob/main/comparison.md)，保留行号并标出缺失项。初版由 AI 生成，使用规则提取和虚构示例笔记。
+以上均为学习项目。初版代码由 AI 生成，测试由 AI 使用公开示例执行。结果仅描述这组小规模开发样例。

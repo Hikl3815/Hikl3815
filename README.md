@@ -11,3 +11,7 @@ A Python service retrieves paragraphs from bilingual notes. A Java client fetche
 **One useful miss**　Searching for `speed` misses a passage about `latency`. Returning more results cannot fix zero word overlap. My next experiment is to compare keyword and semantic retrieval and count the false matches each introduces.
 
 [Search implementation](https://github.com/Hikl3815/knowledgehub/blob/master/search_api.py) · [Evaluation cases](https://github.com/Hikl3815/knowledgehub/blob/master/evaluate.py) · [Learning plan](https://github.com/Hikl3815/knowledgehub/blob/master/README.zh-CN.md)
+
+### [ResearchAgent](https://github.com/Hikl3815/research-agent) · Comparing reading notes
+
+Which methods did I record, and where are the gaps? This offline Python prototype turns Markdown notes into a [side-by-side comparison](https://github.com/Hikl3815/research-agent/blob/main/comparison.md). Each excerpt links to its source line. The AI-generated starter uses rules and fictional notes to make the extraction easy to check.

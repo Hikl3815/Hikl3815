@@ -19,4 +19,4 @@ Asked for a cache price, a small local Qwen model selected “Invalidate entries
 
 [Inspect the ten cases](https://github.com/Hikl3815/llm-eval/blob/main/reports/extract.json) · [Run locally](https://github.com/Hikl3815/llm-eval#reproduce) · [View the comparison table](https://github.com/Hikl3815/research-agent/blob/main/comparison.md)
 
-These are learning projects. AI generated the initial code and ran the checks on public examples. The results describe a small development set.
+These are learning projects.The results describe a small development set.

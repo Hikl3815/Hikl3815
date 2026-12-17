@@ -4,14 +4,19 @@
 
 I study molecular machine learning and am learning to build LLM applications with Python and Java. Reading research papers sparked a question for me. When an assistant cites a paper, does the passage actually support its answer?
 
-### [KnowledgeHub](https://github.com/Hikl3815/knowledgehub) · Local document search
+### Local AI applications
 
-A Python service retrieves paragraphs from bilingual notes. A Java client fetches the results, and a citation checker verifies exact quotes against their sources. The AI-generated starter includes an [optional local model adapter](https://github.com/Hikl3815/knowledgehub/blob/master/ask.py). Its tests use simulated responses. Live model evaluation is still open.
+| Project | What to explore |
+| --- | --- |
+| [KnowledgeHub](https://github.com/Hikl3815/knowledgehub) · Python | Retrieve bilingual notes with BM25 and trace each quote back to its paragraph. |
+| [LLM Gateway](https://github.com/Hikl3815/llm-gateway) · Java 21 | Limit concurrent requests, handle timeouts and inspect local inference metrics. |
+| [LLM Eval](https://github.com/Hikl3815/llm-eval) · Python | Compare generated claims and sentence selection on the same ten questions. |
+| [ResearchAgent](https://github.com/Hikl3815/research-agent) · Python | Compare reading notes and validate selected lines within a fixed call budget. |
 
-**One useful miss**　Searching for `speed` misses a passage about `latency`. Returning more results cannot fix zero word overlap. My next experiment is to compare keyword and semantic retrieval and count the false matches each introduces.
+### When a quotation is accurate but the answer is wrong
 
-[Search implementation](https://github.com/Hikl3815/knowledgehub/blob/master/search_api.py) · [Evaluation cases](https://github.com/Hikl3815/knowledgehub/blob/master/evaluate.py) · [Learning plan](https://github.com/Hikl3815/knowledgehub/blob/master/README.zh-CN.md)
+Asked for a cache price, a small local Qwen model selected “Invalidate entries after updating the index.” The quote was exact. The notes never gave a price. This example shows why the [evaluation](https://github.com/Hikl3815/llm-eval#results) tracks retrieval and abstention separately.
 
-### [ResearchAgent](https://github.com/Hikl3815/research-agent) · Comparing reading notes
+[Inspect the ten cases](https://github.com/Hikl3815/llm-eval/blob/main/reports/extract.json) · [Run locally](https://github.com/Hikl3815/llm-eval#reproduce) · [View the comparison table](https://github.com/Hikl3815/research-agent/blob/main/comparison.md)
 
-Which methods did I record, and where are the gaps? This offline Python prototype turns Markdown notes into a [side-by-side comparison](https://github.com/Hikl3815/research-agent/blob/main/comparison.md). Each excerpt links to its source line. The AI-generated starter uses rules and fictional notes to make the extraction easy to check.
+These are learning projects. AI generated the initial code and ran the checks on public examples. The results describe a small development set.
